@@ -8,5 +8,14 @@ function getComputerChoice(){
         return 'scissors';
     }
 }
+function geHumanChoice(){
+    let humanChoice = prompt('Enter rock, paper, or scissors:').toLowerCase();
+    while (humanChoice !== 'rock' && humanChoice !== 'paper' && humanChoice !== 'scissors') {
+    humanChoice = prompt('Invalid choice. Plese choose rock, paper, or scissors')
+    }
+    return humanChoice;
+}
 
-console.log(getComputerChoice());
+
+let humanScore = 0;
+let computerScore = 0;
