@@ -19,3 +19,18 @@ function geHumanChoice(){
 
 let humanScore = 0;
 let computerScore = 0;
+
+function playRound(humanChoice, computerChoice){
+    if (humanChoice == computerChoice) {
+        return 'It\'s a tie!';
+    } 
+    if (
+        (humanChoice === 'rock' && computerChoice === 'paper') || 
+        (humanChoice === 'papaer' && computerChoice === 'rock') ||
+        (humanChoice === 'scissors' && computerChoice === 'paper')
+    ) {
+        return 'You win!'
+    } else {
+        return 'You lose.'
+    }
+}
